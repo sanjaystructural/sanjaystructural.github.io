@@ -4,7 +4,7 @@ Professional portfolio website for Sanjay Soni — Civil & Structural Engineerin
 
 Live Site
 
-https://sanjaystructural.github.io/sanjaystructural/
+https://sanjaystructural.github.io
 
 Local Preview
 
